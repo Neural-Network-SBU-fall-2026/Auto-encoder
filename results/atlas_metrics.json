@@ -1,0 +1,14 @@
+{
+  "AE": {
+    "explained_variance": 0.43625640869140625,
+    "median_atlas_neighbor_distance": 3.5897333330585908,
+    "median_validation_neighbor_distance": 7.678091049194336,
+    "maximum_atlas_neighbor_distance": 5.741453554658028
+  },
+  "VAE": {
+    "explained_variance": 0.1600683480501175,
+    "median_atlas_neighbor_distance": 1.518199654753736,
+    "median_validation_neighbor_distance": 2.75121533870697,
+    "maximum_atlas_neighbor_distance": 2.2139254215626374
+  }
+}

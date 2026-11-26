@@ -1,0 +1,183 @@
+{
+  "student": {
+    "name": "Sajjad Ranjbar Yazdi",
+    "student_id": "405522012",
+    "course": "Neural Network",
+    "instructor": "Dr. Kheradpisheh"
+  },
+  "config": {
+    "input_channels": 3,
+    "image_size": 32,
+    "encoder_channels": [
+      16,
+      32,
+      64
+    ],
+    "latent_dim": 128
+  },
+  "seed": 42,
+  "epochs": 24,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "minimum_learning_rate": 0.0001,
+  "beta_target": 1.0,
+  "warmup_epochs": 6,
+  "ridge_alpha": 100.0,
+  "split_sha256": "c2ecb62e25d9a431fbb78f4f067964a963aa0dbbc56bd0ec1e31276de35dc33e",
+  "training_images": 28000,
+  "validation_images": 7000,
+  "unseen_test_images": 3000,
+  "parameter_counts": {
+    "32": {
+      "AE": 150211,
+      "VAE": 183011
+    },
+    "128": {
+      "AE": 346915,
+      "VAE": 478115
+    },
+    "256": {
+      "AE": 609187,
+      "VAE": 871587
+    }
+  },
+  "AE": {
+    "accuracy": 0.5256666666666666,
+    "classification_report": {
+      "horse": {
+        "precision": 0.5688661114670083,
+        "recall": 0.888,
+        "f1-score": 0.6934791097227645,
+        "support": 1000.0
+      },
+      "ship": {
+        "precision": 0.45121951219512196,
+        "recall": 0.037,
+        "f1-score": 0.06839186691312385,
+        "support": 1000.0
+      },
+      "truck": {
+        "precision": 0.48047162859248344,
+        "recall": 0.652,
+        "f1-score": 0.553245651251591,
+        "support": 1000.0
+      },
+      "accuracy": 0.5256666666666666,
+      "macro avg": {
+        "precision": 0.5001857507515379,
+        "recall": 0.5256666666666666,
+        "f1-score": 0.43837220929582643,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.5001857507515379,
+        "recall": 0.5256666666666666,
+        "f1-score": 0.43837220929582643,
+        "support": 3000.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        888,
+        13,
+        99
+      ],
+      [
+        357,
+        37,
+        606
+      ],
+      [
+        316,
+        32,
+        652
+      ]
+    ],
+    "best_epoch": 24,
+    "best_validation_objective": 21.621812168666295,
+    "deterministic_validation_sse": 21.621812168666295,
+    "walk_rms_changes": [
+      0.048894062638282776,
+      0.05803001672029495,
+      0.05888260155916214,
+      0.05766439065337181,
+      0.059628624469041824,
+      0.05919654294848442,
+      0.05697427690029144,
+      0.053652215749025345
+    ]
+  },
+  "VAE": {
+    "accuracy": 0.532,
+    "classification_report": {
+      "horse": {
+        "precision": 0.571156289707751,
+        "recall": 0.899,
+        "f1-score": 0.6985236985236986,
+        "support": 1000.0
+      },
+      "ship": {
+        "precision": 0.5609756097560976,
+        "recall": 0.046,
+        "f1-score": 0.08502772643253234,
+        "support": 1000.0
+      },
+      "truck": {
+        "precision": 0.484375,
+        "recall": 0.651,
+        "f1-score": 0.5554607508532423,
+        "support": 1000.0
+      },
+      "accuracy": 0.532,
+      "macro avg": {
+        "precision": 0.5388356331546161,
+        "recall": 0.532,
+        "f1-score": 0.446337391936491,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.5388356331546162,
+        "recall": 0.532,
+        "f1-score": 0.4463373919364911,
+        "support": 3000.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        899,
+        7,
+        94
+      ],
+      [
+        355,
+        46,
+        599
+      ],
+      [
+        320,
+        29,
+        651
+      ]
+    ],
+    "best_epoch": 24,
+    "best_validation_objective": 74.8580793108259,
+    "deterministic_validation_sse": 45.391747837611604,
+    "walk_rms_changes": [
+      0.04428146407008171,
+      0.05528954043984413,
+      0.06021236255764961,
+      0.05394186079502106,
+      0.05297691002488136,
+      0.05308056250214577,
+      0.058418575674295425,
+      0.0559125691652298
+    ]
+  },
+  "versions": {
+    "python": "3.12.14",
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "sklearn": "1.9.1"
+  }
+}
